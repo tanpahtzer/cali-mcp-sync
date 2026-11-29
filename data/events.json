@@ -1,35 +1,7 @@
 {
-  "synced_at": "2026-11-25T01:58:00.526448+00:00",
+  "synced_at": "2026-11-29T04:05:28.370373+00:00",
   "timezone": "America/New_York",
   "events": [
-    {
-      "id": 72,
-      "uid": "I2DUy3AFrt11889@broadcaststaff.com",
-      "title": "NCSU VOLL vs. Miami",
-      "description": "Producer Call Time: 11:00 AM",
-      "start_utc": "2026-11-25T18:00:00+00:00",
-      "end_utc": "2026-11-25T19:00:00+00:00",
-      "tzid": "America/New_York",
-      "source": "ics",
-      "category": "work",
-      "call_time_text": "",
-      "created_at": "2026-08-21T12:21:56+00:00",
-      "updated_at": "2026-10-08T00:23:59+00:00"
-    },
-    {
-      "id": 178,
-      "uid": "cali-d6924159-9e74-4737-b221-fc288a5bf937",
-      "title": "Thanksgiving",
-      "description": "",
-      "start_utc": "2026-11-26T14:00:00+00:00",
-      "end_utc": "2026-11-26T15:00:00+00:00",
-      "tzid": "America/New_York",
-      "source": "phone",
-      "category": "personal",
-      "call_time_text": "",
-      "created_at": "2026-11-23T20:32:22+00:00",
-      "updated_at": "2026-11-23T20:32:22+00:00"
-    },
     {
       "id": 159,
       "uid": "I2DUy3AFrt12941@broadcaststaff.com",
