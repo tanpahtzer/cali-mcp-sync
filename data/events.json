@@ -1,21 +1,7 @@
 {
-  "synced_at": "2026-12-02T04:02:43.743920+00:00",
+  "synced_at": "2026-12-02T05:02:43.022274+00:00",
   "timezone": "America/New_York",
   "events": [
-    {
-      "id": 129,
-      "uid": "I2DUy3AFrt12583@broadcaststaff.com",
-      "title": "NCSU MBB vs. South Carolina",
-      "description": "AP Call Time: 2:00 PM",
-      "start_utc": "2026-12-02T00:00:00+00:00",
-      "end_utc": "2026-12-02T01:00:00+00:00",
-      "tzid": "America/New_York",
-      "source": "ics",
-      "category": "work",
-      "call_time_text": "",
-      "created_at": "2026-10-08T00:23:59+00:00",
-      "updated_at": "2026-10-23T03:02:48+00:00"
-    },
     {
       "id": 162,
       "uid": "cali-80db6838-a35e-4c05-b7db-5537678eb54c",
