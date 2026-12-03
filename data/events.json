@@ -1,21 +1,7 @@
 {
-  "synced_at": "2026-12-03T02:45:26.770496+00:00",
+  "synced_at": "2026-12-03T03:45:27.374786+00:00",
   "timezone": "America/New_York",
   "events": [
-    {
-      "id": 162,
-      "uid": "cali-80db6838-a35e-4c05-b7db-5537678eb54c",
-      "title": "Telehealth appointment",
-      "description": "",
-      "start_utc": "2026-12-02T19:00:00+00:00",
-      "end_utc": "2026-12-02T20:00:00+00:00",
-      "tzid": "America/New_York",
-      "source": "phone",
-      "category": "personal",
-      "call_time_text": "",
-      "created_at": "2026-11-13T12:20:43+00:00",
-      "updated_at": "2026-11-13T12:20:43+00:00"
-    },
     {
       "id": 130,
       "uid": "I2DUy3AFrt12231@broadcaststaff.com",
