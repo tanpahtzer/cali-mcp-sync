@@ -1,49 +1,7 @@
 {
-  "synced_at": "2026-12-08T01:46:10.563937+00:00",
+  "synced_at": "2026-12-17T22:44:42.143265+00:00",
   "timezone": "America/New_York",
   "events": [
-    {
-      "id": 160,
-      "uid": "cali-eeab7ee0-a872-4790-a49d-5cefbf534c76",
-      "title": "San Diego trip",
-      "description": "Fly out 9 AM on the 8th, arrive back 8 PM on the 13th.",
-      "start_utc": "2026-12-08T14:00:00+00:00",
-      "end_utc": "2026-12-14T01:00:00+00:00",
-      "tzid": "America/New_York",
-      "source": "phone",
-      "category": "personal",
-      "call_time_text": "",
-      "created_at": "2026-11-09T18:56:02+00:00",
-      "updated_at": "2026-11-09T18:56:02+00:00"
-    },
-    {
-      "id": 189,
-      "uid": "cali-019656be-7bd3-4831-b2a7-a352fb96a919",
-      "title": "MedFirst appointment",
-      "description": "",
-      "start_utc": "2026-12-14T18:00:00+00:00",
-      "end_utc": "2026-12-14T19:00:00+00:00",
-      "tzid": "America/New_York",
-      "source": "phone",
-      "category": "personal",
-      "call_time_text": "",
-      "created_at": "2026-12-07T16:46:11+00:00",
-      "updated_at": "2026-12-07T16:46:11+00:00"
-    },
-    {
-      "id": 136,
-      "uid": "I2DUy3AFrt12224@broadcaststaff.com",
-      "title": "Duke MBB vs. Campbell",
-      "description": "Bug Call Time: 4:00 PM",
-      "start_utc": "2026-12-16T00:00:00+00:00",
-      "end_utc": "2026-12-16T01:00:00+00:00",
-      "tzid": "America/New_York",
-      "source": "ics",
-      "category": "work",
-      "call_time_text": "4:00 PM",
-      "created_at": "2026-10-13T19:08:25+00:00",
-      "updated_at": "2026-10-13T19:08:25+00:00"
-    },
     {
       "id": 137,
       "uid": "I2DUy3AFrt12225@broadcaststaff.com",
